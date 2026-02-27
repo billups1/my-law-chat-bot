@@ -1,0 +1,31 @@
+# 1. 가상환경 (가장 중요)
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# 2. 보안 및 설정 파일 (API 키 유출 방지)
+.env
+*.env
+.flaskenv
+
+# 3. 벡터 데이터베이스 (인덱싱된 데이터는 로컬에서만 관리)
+chroma_db/
+*.db
+*.sqlite3
+
+# 4. 파이썬 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 5. 로그 및 임시 파일
+*.log
+.DS_Store (Mac용)
+Thumbs.db (Windows용)
+
+# 6. IDE 설정 (개인 설정 파일)
+.vscode/
+.idea/
